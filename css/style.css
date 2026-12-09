@@ -218,67 +218,56 @@ main { flex: 1; }
 
 /* Hero */
 .hero {
-  /* background: linear-gradient(180deg, var(--primary-soft) 0%, var(--bg) 100%);
-  padding: 46px 0 28px;
+  width: 100%;
+  min-height: 520px;
+  padding: 46px 0 36px;
   border-bottom: 1px solid var(--border);
-   */
-    width: 100%;
-    min-height: 520px;
-
-    background-image: url("../assets/Eco-Friendly\ World\ with\ Recycling\ Symbols.png");
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
+  background-image: url("../assets/Eco-Friendly World with Recycling Symbols.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
 }
 
-/* تحسين ألوان النص في القسم الرئيسي */
 .hero h1 {
-    color: #ffffff !important;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.65);
-    font-weight: 800;
-    font-size: 2.3rem;
-    line-height: 1.3;
-    font-weight: 800;
-    margin-bottom: 16px;
+  color: #ffffff !important;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.65);
+  font-weight: 800;
+  font-size: 2.3rem;
+  line-height: 1.3;
+  margin-bottom: 16px;
 }
 
-/* النص الوصفي */
 .hero p {
-    color: #f1fff5 !important;
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
-    line-height: 1.9;
+  color: #f1fff5 !important;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+  line-height: 1.9;
 }
 
-/* العناوين الفرعية */
 .hero h2,
 .hero h3 {
-    color: #ffffff !important;
+  color: #ffffff !important;
 }
 
-/* الأرقام والإحصائيات */
 .hero .stat-number {
-    color: #000000 !important;
-    font-weight: bold;
+  color: #000000 !important;
+  font-weight: bold;
 }
 
-/* النصوص الصغيرة */
 .hero span {
-    color: #00f853;
+  color: #00f853;
 }
 
-/* زر تجربة المطابقة الذكية */
 .hero .btn-outline {
-    color: #ffffff !important;
-    border-color: #ffffff;
+  color: #ffffff !important;
+  border-color: #ffffff;
 }
 
-/* زر استكشف السوق */
 .hero .btn-primary {
-    color: #ffffff !important;
-    background-color: #16865c;
+  color: #ffffff !important;
+  background-color: #16865c;
 }
-
-
 
 .hero-grid {
   display: grid;
@@ -299,7 +288,6 @@ main { flex: 1; }
   margin-bottom: 14px;
 }
 
-
 .text-accent { color: var(--primary); }
 .hero-desc { color: var(--text-muted); font-size: 1.04rem; margin-bottom: 24px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
@@ -318,7 +306,7 @@ main { flex: 1; }
 }
 
 .stat-mini strong { display: block; font-size: 1.4rem; color: var(--primary); }
-.stat-mini span { font-size: 0.82rem; color: var(--text-muted); }
+.stat-mini span { font-size: 0.82rem; color: var(--text-muted) !important; }
 
 /* Showcase Card & Cards */
 .eco-showcase-card, .card {
@@ -1008,7 +996,6 @@ input[type="range"] { padding: 0; accent-color: var(--primary); cursor: pointer;
 
 .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
-
 /* إضافة تصنيف جديد ديناميكياً */
 .category-select-row {
   display: flex;
@@ -1072,16 +1059,6 @@ input[type="range"] { padding: 0; accent-color: var(--primary); cursor: pointer;
   gap: 8px;
   flex-wrap: wrap;
 }
-
-@media (max-width: 640px) {
-  .category-select-row {
-    flex-direction: column;
-  }
-  .new-cat-fields {
-    grid-template-columns: 1fr;
-  }
-}
-
 
 /* Custom Logo & Hero Banner Enhancements */
 .hero-visual {
