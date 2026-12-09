@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جدّدها | امنح الأشياء حياة ثانية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-logo">
+          <img src="assets/logo.png" alt="شعار جدّدها" class="brand-logo-img" />
+        </span>
+        <div>
+          <span class="brand-title">جدّدها</span>
+          <span class="brand-sub">امنح الأشياء حياة ثانية</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-nav="home">الرئيسية</button>
+        <button class="nav-btn" data-nav="marketplace">السوق</button>
+        <button class="nav-btn" data-nav="student">ركن الطلاب 🎓</button>
+        <button class="nav-btn" data-nav="matching">المطابقة الذكية ✨</button>
+        <button class="nav-btn" data-nav="impact">الأثر البيئي</button>
+        <button class="nav-btn" data-nav="favorites">
+          المفضلة <span class="badge-count" id="navFavCount">0</span>
+        </button>
+        <button class="nav-btn" data-nav="profile">حسابي</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" title="تبديل الوضع الليلي/النهاري" aria-label="تبديل المظهر">
+          <svg id="sunIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="moonIcon" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+        <button class="btn btn-primary btn-sm" data-nav="add-item">+ أضف غرضاً</button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain">
+    <!-- 1. الصفحة الرئيسية -->
+    <section id="view-home" class="view-section active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="pill-tag">🌱 منصة التبادل المجتمعي والاستدامة الذكية</span>
+            <h1>لا ترمِ أشياءك القديمة.. <span class="text-accent">جدّدها</span> وامنحها حياة ثانية!</h1>
+            <p class="hero-desc">
+              منصة <strong>«جدّدها»</strong> تربط بين طلاب الجامعات وأفراد المجتمع لتبادل الكتب الدراسية، الآلات الحاسبة، الأدوات الهندسية، والإلكترونيات — عبر التبادل الذكي، التبرع المجاني، أو الإعارة.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-primary btn-lg" data-nav="marketplace">استكشف السوق الآن</button>
+              <button class="btn btn-outline btn-lg" data-nav="matching">جرّب المطابقة الذكية ✨</button>
+            </div>
+            <div class="hero-stats" id="homeQuickStats"></div>
+          </div>
+
+          <!-- <div class="hero-visual">
+            <div class="hero-banner-wrapper">
+              <img src="assets/hero-banner.png" alt="منصة جدّدها لإعادة التدوير والاستدامة" class="hero-banner-img" />
+            </div>
+            <div class="eco-showcase-card">
+              <div class="showcase-header">
+                <span class="dot green"></span><span class="dot amber"></span><span class="dot gray"></span>
+                <span class="showcase-title">محرك المطابقة الذكية — AI Match</span>
+              </div>
+              <div class="swap-demo-box">
+                <div class="swap-node">
+                  <span class="node-badge">عرضك الحالي</span>
+                  <strong>📘 مرجع الخوارزميات وهياكل البيانات</strong>
+                  <small>تحتاج: آلة حاسبة علمية Casio</small>
+                </div>
+                <div class="swap-connector">⇄ توافق ثنائي 96%</div>
+                <div class="swap-node">
+                  <span class="node-badge success">أفضل تطابق مقترح</span>
+                  <strong>🧮 آلة حاسبة Casio fx-991EX</strong>
+                  <small>تبحث عن: كتاب خوارزميات أو هياكل بيانات</small>
+                </div>
+              </div>
+              <button class="btn btn-secondary w-full" data-nav="matching">افتح محرك المطابقة المتقدم ←</button> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- التصنيفات الرئيسية -->
+      <div class="container section-block">
+        <div class="section-head">
+          <div>
+            <h2>تصفح حسب التصنيف</h2>
+            <p>اختر الفئة التي تبحث عنها للوصول السريع للأغراض المتاحة</p>
+          </div>
+          <button class="btn btn-ghost" data-nav="marketplace">عرض السوق بالكامل ←</button>
+        </div>
+        <div class="categories-grid" id="homeCategoriesGrid"></div>
+      </div>
+
+      <!-- أحدث الأغراض المضافة -->
+      <div class="container section-block">
+        <div class="section-head">
+          <div>
+            <h2>أحدث الأغراض المضافة</h2>
+            <p>عروض حية جاهزة للتبادل أو التبرع أو الإعارة</p>
+          </div>
+          <button class="btn btn-outline btn-sm" data-nav="marketplace">عرض كل الأغراض</button>
+        </div>
+        <div class="items-grid" id="homeFeaturedGrid"></div>
+      </div>
+
+      <!-- دعوة لاتخاذ إجراء -->
+      <div class="container section-block">
+        <div class="cta-banner">
+          <div>
+            <h2>هل أنهيت فصلك الدراسي ولديك كتب أو أدوات لا تحتاجها؟</h2>
+            <p>اضغط CTRL+Z على الهدر البيئي وشارك أشياءك مع زميل يحتاجها في أقل من دقيقة.</p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn-white btn-lg" data-nav="add-item">+ أضف غرضك الآن</button>
+            <button class="btn btn-outline-white btn-lg" data-nav="student">دخول ركن الطلاب</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. سوق الأغراض + داشبورد التصنيفات التفاعلي -->
+    <section id="view-marketplace" class="view-section">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>سوق «جدّدها» المجتمعي</h1>
+            <p>تصفح الإحصائيات الفورية للتصنيفات، وابحث وفلتر بسلاسة</p>
+          </div>
+          <button class="btn btn-primary" data-nav="add-item">+ إضافة غرض جديد</button>
+        </div>
+
+        <!-- داشبورد التصنيفات والإحصائيات داخل السوق -->
+        <div class="market-dashboard card" id="marketDashboard">
+          <div class="dash-top-row">
+            <div>
+              <h3 class="dash-title">📊 لوحة تحكم التصنيفات والعروض (اضغط على أي تصنيف للفلترة الفورية)</h3>
+            </div>
+            <div class="dash-type-pills" id="dashTypePills"></div>
+          </div>
+          <div class="dash-cats-strip" id="dashCatsStrip"></div>
+        </div>
+
+        <!-- شريط البحث والفلترة -->
+        <div class="filter-bar card">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="text" id="marketSearch" placeholder="ابحث باسم الغرض، الوصف، الكلية، أو الغرض المطلوب..." />
+          </div>
+          <select id="marketCategoryFilter" aria-label="تصفية حسب التصنيف">
+            <option value="all">جميع التصنيفات</option>
+          </select>
+          <select id="marketTypeFilter" aria-label="تصفية حسب نوع العرض">
+            <option value="all">جميع أنواع العروض</option>
+            <option value="تبادل">تبادل</option>
+            <option value="تبرع مجاني">تبرع مجاني</option>
+            <option value="إعارة">إعارة</option>
+          </select>
+          <select id="marketConditionFilter" aria-label="تصفية حسب الحالة">
+            <option value="all">جميع الحالات</option>
+            <option value="جديد">جديد</option>
+            <option value="كالجديد">كالجديد</option>
+            <option value="جيد جداً">جيد جداً</option>
+            <option value="مستعمل - بحالة جيدة">مستعمل - بحالة جيدة</option>
+          </select>
+          <select id="marketSort" aria-label="الترتيب">
+            <option value="newest">الأحدث أولاً</option>
+            <option value="oldest">الأقدم أولاً</option>
+          </select>
+          <button class="btn btn-ghost btn-sm" id="resetFiltersBtn">إعادة ضبط</button>
+        </div>
+
+        <div class="results-meta">
+          <span id="marketResultsCount">جاري التحميل...</span>
+          <span id="activeFilterHint" class="active-filter-hint"></span>
+        </div>
+
+        <div class="items-grid" id="marketplaceGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. ركن الطلاب الجامعيين -->
+    <section id="view-student" class="view-section">
+      <div class="container section-block">
+        <div class="student-banner card">
+          <div>
+            <span class="pill-tag">🎓 مخصص لطلاب الجامعات والمعاهد</span>
+            <h1>ركن الطلاب الجامعيين</h1>
+            <p>تبادل الكتب الدراسية، الآلات الحاسبة العلمية، أدوات الرسم الهندسي، وقطع الإلكترونيات مع زملائك بسهولة.</p>
+          </div>
+          <button class="btn btn-primary" data-nav="add-item">+ شارك أداة دراسية</button>
+        </div>
+
+        <div class="student-tabs" id="studentCategoryTabs"></div>
+        <div class="items-grid" id="studentGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. خوارزمية المطابقة الذكية المتطورة -->
+    <section id="view-matching" class="view-section">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>محرك المطابقة الذكية المتطور ✨</h1>
+            <p>تحليل متعدد المعايير (التوافق الثنائي، الجذور اللغوية، تقارب القيمة، والانتماء الجامعي) لاكتشاف أفضل صفقات التبادل</p>
+          </div>
+        </div>
+
+        <div class="matching-controls card">
+          <div class="matching-grid-controls">
+            <div>
+              <label for="matchSourceSelect"><strong>1. اختر الغرض الذي تريد مبادلته:</strong></label>
+              <select id="matchSourceSelect" class="mt-8"></select>
+            </div>
+            <div>
+              <label for="matchMinScore"><strong>2. الحد الأدنى لنسبة التوافق: <span id="matchMinScoreVal" class="text-accent">40%</span></strong></label>
+              <input type="range" id="matchMinScore" min="20" max="90" step="5" value="40" class="mt-8" />
+            </div>
+            <div style="display:flex; align-items:flex-end;">
+              <button class="btn btn-primary w-full" id="runMatchBtn">تحليل ومطابقة ذكية ⚡</button>
+            </div>
+          </div>
+          <div id="selectedSourceSummary" class="source-summary"></div>
+        </div>
+
+        <!-- تبويبات نوع المطابقة -->
+        <div class="match-filter-tabs mt-24" id="matchModeTabs">
+          <button class="tab-chip active" data-match-mode="all">جميع التطابقات</button>
+          <button class="tab-chip" data-match-mode="mutual">🔄 تبادل ثنائي مباشر (Mutual Swap)</button>
+          <button class="tab-chip" data-match-mode="chain">🔗 تبادل ثلاثي ذكي (3-Way Chain)</button>
+        </div>
+
+        <div class="section-head mt-24">
+          <h2 id="matchesHeading">الاقتراحات المتوافقة</h2>
+          <span class="pill-tag" style="margin:0;" id="matchesCountBadge">0 اقتراحات</span>
+        </div>
+        <div class="matches-list" id="matchesContainer"></div>
+      </div>
+    </section>
+
+    <!-- 5. إضافة غرض جديد -->
+    <section id="view-add-item" class="view-section">
+      <div class="container section-block narrow-container">
+        <div class="card form-card">
+          <div class="form-header">
+            <h1>إضافة غرض جديد إلى «جدّدها»</h1>
+            <p>أدخل تفاصيل الغرض وسيقوم محرك المطابقة الذكية بربطه تلقائياً بالعروض المناسبة</p>
+          </div>
+
+          <form id="addItemForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label for="itemTitle">اسم الغرض <span class="req">*</span></label>
+                <input type="text" id="itemTitle" placeholder="مثال: كتاب أساسيات البرمجة بلغة C# أو آلة حاسبة علمية" required />
+                <small class="error-msg" id="err-itemTitle"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="itemCategory">التصنيف <span class="req">*</span></label>
+                <div class="category-select-row">
+                  <select id="itemCategory" required></select>
+                  <button type="button" class="btn btn-outline btn-sm" id="toggleNewCatBtn" title="إضافة تصنيف جديد">+ تصنيف جديد</button>
+                </div>
+                <small class="error-msg" id="err-itemCategory"></small>
+              </div>
+
+              <div class="form-group full new-category-panel hidden" id="newCategoryPanel">
+                <div class="new-cat-header">
+                  <strong>✨ إضافة تصنيف جديد للمنصة</strong>
+                  <span class="muted">سيُحفظ التصنيف تلقائياً ويظهر لجميع المستخدمين في السوق والمطابقة والبحث</span>
+                </div>
+                <div class="new-cat-fields">
+                  <div>
+                    <label for="newCategoryName">اسم التصنيف الجديد <span class="req">*</span></label>
+                    <input type="text" id="newCategoryName" placeholder="مثال: أدوات رسم، معدات تصوير، ألعاب تعليمية..." maxlength="40" />
+                  </div>
+                  <div>
+                    <label for="newCategoryIcon">أيقونة التصنيف</label>
+                    <select id="newCategoryIcon">
+                      <option value="🏷️">🏷️ عام</option>
+                      <option value="🎨">🎨 فنون ورسم</option>
+                      <option value="📷">📷 تصوير وكاميرات</option>
+                      <option value="⚽">⚽ رياضة</option>
+                      <option value="🎮">🎮 ألعاب وترفيه</option>
+                      <option value="🛠️">🛠️ عدد وصيانة</option>
+                      <option value="👕">👕 ملابس وإكسسوارات</option>
+                      <option value="🌱">🌱 زراعة ونباتات</option>
+                      <option value="🩺">🩺 أدوات طبية</option>
+                    </select>
+                  </div>
+                  <div class="new-cat-student-check">
+                    <label class="checkbox-inline">
+                      <input type="checkbox" id="newCategoryIsStudent" />
+                      <span>إظهاره أيضاً في «ركن الطلاب 🎓»</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="new-cat-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="saveNewCategoryBtn">حفظ التصنيف واختياره</button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="cancelNewCategoryBtn">إلغاء</button>
+                </div>
+                <small class="error-msg" id="err-newCategory"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="itemCondition">حالة الغرض <span class="req">*</span></label>
+                <select id="itemCondition" required>
+                  <option value="">-- اختر الحالة --</option>
+                  <option value="جديد">جديد</option>
+                  <option value="كالجديد">كالجديد</option>
+                  <option value="جيد جداً">جيد جداً</option>
+                  <option value="مستعمل - بحالة جيدة">مستعمل - بحالة جيدة</option>
+                </select>
+                <small class="error-msg" id="err-itemCondition"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="itemType">نوع العرض <span class="req">*</span></label>
+                <select id="itemType" required>
+                  <option value="تبادل">تبادل (مقايضة بغرض آخر)</option>
+                  <option value="تبرع مجاني">تبرع مجاني</option>
+                  <option value="إعارة">إعارة مؤقتة (للفصل الدراسي مثلاً)</option>
+                </select>
+                <small class="error-msg" id="err-itemType"></small>
+              </div>
+
+              <div class="form-group" id="desiredCategoryGroup">
+                <label for="itemDesiredCategory">التصنيف المطلوب في المقابل</label>
+                <select id="itemDesiredCategory">
+                  <option value="أي تصنيف">أي تصنيف مناسب</option>
+                </select>
+              </div>
+
+              <div class="form-group full" id="desiredItemGroup">
+                <label for="itemDesiredText">ماذا تود الحصول عليه في المقابل؟</label>
+                <input type="text" id="itemDesiredText" placeholder="مثال: آلة حاسبة علمية، كتاب خوارزميات، أو بوردة أردوينو" />
+              </div>
+
+              <div class="form-group full">
+                <label for="itemDescription">وصف الغرض <span class="req">*</span></label>
+                <textarea id="itemDescription" rows="4" placeholder="اكتب وصفاً واضحاً لحالة الغرض، ملحقاته، ومكان التسليم المقترح..." required></textarea>
+                <small class="error-msg" id="err-itemDescription"></small>
+              </div>
+
+              <div class="form-group full">
+                <label for="itemImageInput">صورة الغرض (اختياري - يتم ضغطها تلقائياً)</label>
+                <div class="upload-area" id="uploadArea">
+                  <input type="file" id="itemImageInput" accept="image/png, image/jpeg, image/webp" />
+                  <p>اختر صورة من جهازك أو اتركه فارغاً لاستخدام صورة توضيحية مصممة حسب التصنيف</p>
+                </div>
+                <small class="error-msg" id="err-itemImage"></small>
+                <div id="imagePreviewBox" class="image-preview-box hidden">
+                  <img id="imagePreview" src="" alt="معاينة الصورة" />
+                  <button type="button" class="btn btn-sm btn-danger" id="removeImageBtn">إزالة الصورة</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">نشر الغرض الآن</button>
+              <button type="button" class="btn btn-ghost" data-nav="marketplace">إلغاء</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. حاسبة الأثر البيئي ولوحة إحصائيات المجتمع -->
+    <section id="view-impact" class="view-section">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>حاسبة الأثر البيئي وإحصائيات المجتمع 🌍</h1>
+            <p>اكتشف كيف تساهم إعادة استخدام الأغراض في حماية البيئة وتقليل النفايات</p>
+          </div>
+        </div>
+
+        <div class="disclaimer-box">
+          <strong>تنويه علمي:</strong> القيم البيئية المعروضة أدناه هي <strong>تقديرات تقريبية توضيحية</strong> مبنية على متوسط دورة حياة المنتجات لغرض التوعية البيئية.
+        </div>
+
+        <div class="impact-layout">
+          <div class="card">
+            <h2>🧮 حاسبة الأثر البيئي التفاعلية</h2>
+            <p class="muted">حرّك المؤشرات لمحاكاة عدد الأغراض التي قمت بإعادة استخدامها أو التبرع بها:</p>
+
+            <div class="slider-group">
+              <div class="slider-label"><span>📚 الكتب والمراجع الدراسية</span><strong id="calcBooksVal">4</strong></div>
+              <input type="range" id="calcBooks" min="0" max="30" value="4" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label"><span>💻 الإلكترونيات والآلات الحاسبة</span><strong id="calcElecVal">2</strong></div>
+              <input type="range" id="calcElec" min="0" max="20" value="2" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label"><span>📐 الأدوات الهندسية والمكتبية</span><strong id="calcToolsVal">3</strong></div>
+              <input type="range" id="calcTools" min="0" max="25" value="3" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label"><span>🏠 مستلزمات أخرى</span><strong id="calcOtherVal">1</strong></div>
+              <input type="range" id="calcOther" min="0" max="25" value="1" />
+            </div>
+
+            <div class="calc-results-grid" id="calcResultsGrid"></div>
+          </div>
+
+          <div class="card">
+            <h2>📊 لوحة إحصائيات مجتمع «جدّدها»</h2>
+            <p class="muted">إحصائيات حية محدثة تلقائياً من بيانات المنصة:</p>
+            <div class="community-kpis" id="communityKpis"></div>
+
+            <h3 class="mt-24">توزيع الأغراض حسب التصنيف</h3>
+            <div class="bar-chart-list" id="categoryChartContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. المفضلة -->
+    <section id="view-favorites" class="view-section">
+      <div class="container section-block">
+        <div class="page-header">
+          <div>
+            <h1>قائمة المفضلة ❤️</h1>
+            <p>الأغراض التي قمت بحفظها للرجوع إليها لاحقاً</p>
+          </div>
+        </div>
+        <div class="items-grid" id="favoritesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. الملف الشخصي -->
+    <section id="view-profile" class="view-section">
+      <div class="container section-block">
+        <div class="profile-header card" id="profileHeaderCard"></div>
+
+        <div class="section-head mt-24">
+          <h2>أغراضي المنشورة على المنصة</h2>
+          <button class="btn btn-primary btn-sm" data-nav="add-item">+ إضافة غرض</button>
+        </div>
+        <div class="items-grid" id="userListingsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة تفاصيل الغرض -->
+  <div class="modal-backdrop hidden" id="itemModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="إغلاق">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- حاوية الإشعارات -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="شعار جدّدها" class="footer-logo-img" />
+        <span><strong>جدّدها (Jadidha)</strong> — منصة ذكية للتبادل المجتمعي والاستدامة وتقليل الهدر.</span>
+      </div>
+      <div class="footer-meta">
+        تصميم وتطوير فريق <strong>CTRL Z</strong> ⌨️ • 
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/marketplace.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/impact.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

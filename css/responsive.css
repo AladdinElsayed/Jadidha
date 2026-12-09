@@ -1,0 +1,30 @@
+@media (max-width: 1024px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .filter-bar { grid-template-columns: 1fr 1fr; }
+  .search-box { grid-column: 1 / -1; }
+  .impact-layout { grid-template-columns: 1fr; }
+  .matching-grid-controls { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn { display: grid; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    left: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 20px;
+    box-shadow: var(--shadow);
+  }
+  .nav-links.open { display: flex; }
+  .hero h1 { font-size: 1.8rem; }
+  .hero-stats { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .match-card { grid-template-columns: 1fr; text-align: center; }
+  .match-card img { margin: 0 auto; }
+}
