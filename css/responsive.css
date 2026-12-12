@@ -5,7 +5,11 @@
   .matching-grid-controls { grid-template-columns: 1fr; }
 }
 
+<<<<<<< HEAD
 /* تظبيط الـ Hero من أول 991px */
+=======
+/* تظبيط الـ Hero من أول 991px وإخفاء الصورة */
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77
 @media (max-width: 991px) {
   .hero {
     background-image: none !important;
@@ -14,13 +18,26 @@
     padding: 36px 0 28px;
   }
 
+<<<<<<< HEAD
+=======
+  /* إخفاء البانر/الصورة الجانبية إن وجدت */
+  .hero-banner-wrapper,
+  .hero-banner-img {
+    display: none !important;
+  }
+
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 24px;
     text-align: center;
   }
 
+<<<<<<< HEAD
   /* إعادة ألوان النصوص لتتناسب مع الخلفية الفاتحة/الليلية */
+=======
+  /* إعادة ألوان النصوص لتتناسب مع الخلفية الفاتحة/الليلية بعد اختفاء الصورة */
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77
   .hero h1 {
     color: var(--text) !important;
     text-shadow: none;
@@ -62,6 +79,14 @@
   .hero .btn-outline:hover {
     background: var(--primary-soft);
   }
+<<<<<<< HEAD
+=======
+
+  /* محاذاة كروت الـ showcase لليمين كما هي */
+  .eco-showcase-card {
+    text-align: right;
+  }
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77
 }
 
 @media (max-width: 768px) {
@@ -108,4 +133,8 @@
   .new-cat-fields {
     grid-template-columns: 1fr;
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77

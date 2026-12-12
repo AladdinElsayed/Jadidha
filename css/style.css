@@ -1060,7 +1060,33 @@ input[type="range"] { padding: 0; accent-color: var(--primary); cursor: pointer;
   flex-wrap: wrap;
 }
 
+<<<<<<< HEAD
 /* Custom Logo Enhancements */
+=======
+/* Custom Logo & Hero Banner Enhancements */
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-banner-wrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  background: var(--surface);
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+>>>>>>> 699d65d40aa8ab5054c3f4e078d40170b34eee77
 .footer-brand {
   display: flex;
   align-items: center;
