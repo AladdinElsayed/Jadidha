@@ -1,13 +1,80 @@
 @media (max-width: 1024px) {
-  .hero-grid { grid-template-columns: 1fr; }
   .filter-bar { grid-template-columns: 1fr 1fr; }
   .search-box { grid-column: 1 / -1; }
   .impact-layout { grid-template-columns: 1fr; }
   .matching-grid-controls { grid-template-columns: 1fr; }
 }
 
+/* تظبيط الـ Hero من أول 991px */
+@media (max-width: 991px) {
+  .hero {
+    background-image: none !important;
+    background: linear-gradient(180deg, var(--primary-soft) 0%, var(--bg) 100%);
+    min-height: auto;
+    padding: 36px 0 28px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    text-align: center;
+  }
+
+  /* إعادة ألوان النصوص لتتناسب مع الخلفية الفاتحة/الليلية */
+  .hero h1 {
+    color: var(--text) !important;
+    text-shadow: none;
+    font-size: 2rem;
+  }
+
+  .hero p,
+  .hero .hero-desc {
+    color: var(--text-muted) !important;
+    text-shadow: none;
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  .hero h2,
+  .hero h3 {
+    color: var(--text) !important;
+  }
+
+  .hero span {
+    color: var(--primary);
+  }
+
+  .hero .stat-number,
+  .hero .stat-mini strong {
+    color: var(--primary) !important;
+  }
+
+  /* تظبيط الأزرار */
+  .hero-cta {
+    justify-content: center;
+  }
+
+  .hero .btn-outline {
+    color: var(--primary) !important;
+    border-color: var(--primary);
+  }
+
+  .hero .btn-outline:hover {
+    background: var(--primary-soft);
+  }
+}
+
 @media (max-width: 768px) {
   .mobile-menu-btn { display: grid; }
+
+  /* إخفاء زر إضافة عنصر في الناف بار على الشاشات الصغيرة */
+  .navbar .nav-actions .btn-primary,
+  .navbar .nav-actions [data-view="add"],
+  .navbar .nav-actions [data-target="add"],
+  .navbar .add-item-btn {
+    display: none !important;
+  }
+
   .nav-links {
     display: none;
     position: absolute;
@@ -21,10 +88,24 @@
     padding: 14px 20px;
     box-shadow: var(--shadow);
   }
+
   .nav-links.open { display: flex; }
-  .hero h1 { font-size: 1.8rem; }
+
+  .hero h1 { font-size: 1.65rem; }
+  .hero-cta { flex-direction: column; }
+  .hero-cta .btn { width: 100%; }
   .hero-stats { grid-template-columns: 1fr; }
+
   .form-grid { grid-template-columns: 1fr; }
   .match-card { grid-template-columns: 1fr; text-align: center; }
   .match-card img { margin: 0 auto; }
+}
+
+@media (max-width: 640px) {
+  .category-select-row {
+    flex-direction: column;
+  }
+  .new-cat-fields {
+    grid-template-columns: 1fr;
+  }
 }
